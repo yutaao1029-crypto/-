@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>プリント → 一問一答メーカー</title>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@4.0.2/dist/tesseract.min.js"></script>
+  <script defer src="main.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>プリント → 一問一答メーカー</h1>
+
+  <input type="file" id="imageInput" accept="image/*">
+  <p>赤文字の部分が答えになります。</p>
+
+  <canvas id="canvas" style="display:none;"></canvas>
+
+  <div id="result"></div>
+</body>
+</html>
